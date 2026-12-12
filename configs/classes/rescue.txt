@@ -1,0 +1,11 @@
+debris, rubble
+water, waterbody
+building-no-damage, undamaged building
+building-medium-damage, moderately damaged building
+building-major-damage, severely damaged building
+building-total-destruction, completely destroyed building
+vehicle, car
+road, roadway
+tree, vegetation
+pool, artificial pool
+sand, sandy surface

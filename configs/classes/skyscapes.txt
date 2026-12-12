@@ -1,0 +1,20 @@
+low vegetation, lawn area
+Paved road, asphalt road
+Non-paved road, unpaved road
+Paved parking place, paved parking lot
+Non-paved parking place, unpaved parking area
+Bikeways, bicycle lane
+Sidewalks, pavement, footpath
+Entrance exit, entry/exit zone
+Danger area, hazardous area
+Lane-markings, lane lines
+Building, structure
+Car, private vehicle
+Trailer, towed trailer
+Van, delivery van, cargo van
+Truck, lorry
+Long truck, articulated truck
+Bus, coach
+Clutter, garbage bins, fences, outdoor furniture
+Impervious surface, artificial surface, construction sites, low wall, rocky terrain, river
+Tree, large bushes, arboreal vegetation

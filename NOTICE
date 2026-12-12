@@ -1,0 +1,9 @@
+SANO3
+Copyright 2026 The SANO3 Authors
+
+The original SANO3 code is licensed under the Apache License, Version 2.0.
+See LICENSE for the full text.
+
+This distribution includes software from Meta Platforms, Inc. and affiliates,
+OpenMMLab, OpenAI and the OpenCLIP contributors. Each third-party component
+retains its own license. See third_party/README.md and third_party/licenses/.

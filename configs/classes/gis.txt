@@ -1,0 +1,3 @@
+building, house, roof, car, vehicle, grass, tree, water, lake, playground
+sidewalk, crosswalk, footway, side pavement
+roads, roadway, carriageway

@@ -1,0 +1,3 @@
+Limestone, Solvent-grade limestone
+Sandstone, Quartzite
+Shale, brick

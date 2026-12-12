@@ -1,0 +1,10 @@
+Sky, sky background
+Deciduous trees, hardwood trees
+Coniferous trees, needle-leaf trees
+Fallen trees, downed trees
+Dirt ground, bare soil
+Ground vegetation, ground cover
+Rocks, stones
+Building, house
+Fence, boundary fence
+Car, vehicle

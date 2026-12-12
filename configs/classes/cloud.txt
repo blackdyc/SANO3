@@ -1,0 +1,4 @@
+Clear sky, barren, forest, grass, crops, shrubland, snow, ice, urban, water, wetlands
+Cloud Shadow, cloud-cast shadow
+Thin Cloud, light cloud
+Thick Cloud, dense cloud

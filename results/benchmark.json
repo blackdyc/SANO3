@@ -1,0 +1,42 @@
+[
+  {
+    "dataset": "Forest",
+    "config": "configs/forest.py",
+    "mIoU": 33.84
+  },
+  {
+    "dataset": "Cloud",
+    "config": "configs/cloud.py",
+    "mIoU": 29.79
+  },
+  {
+    "dataset": "Rescue",
+    "config": "configs/rescue.py",
+    "mIoU": 36.65
+  },
+  {
+    "dataset": "GIS",
+    "config": "configs/gis.py",
+    "mIoU": 42.66
+  },
+  {
+    "dataset": "YRCC",
+    "config": "configs/yrcc.py",
+    "mIoU": 58.44
+  },
+  {
+    "dataset": "SkyScapes",
+    "config": "configs/skyscapes.py",
+    "mIoU": 26.85
+  },
+  {
+    "dataset": "RSMI",
+    "config": "configs/rsmi.py",
+    "mIoU": 28.74
+  },
+  {
+    "dataset": "Barley",
+    "config": "configs/barley.py",
+    "mIoU": 25.75
+  }
+]

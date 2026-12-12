@@ -1,0 +1,3 @@
+shore, bank
+water, river
+ice, river ice, frozen river

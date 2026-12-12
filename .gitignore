@@ -1,0 +1,25 @@
+# Datasets, checkpoints and generated results
+/data/
+/weights/
+/outputs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npz
+
+# Local Python environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+.cache/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editors and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
