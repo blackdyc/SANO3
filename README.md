@@ -89,13 +89,13 @@ Each evaluation starts with an empty prototype bank and processes images in sort
 If you use SANO3 or FG-OVSSRS Bench in your research, please cite our paper.
 
 ```bibtex
-@inproceedings{deng2026sano3,
-  title     = {From Visual Primitives to Semantic Masks: Fine-Grained Visual-Linguistic Alignment for Open-Vocabulary Remote Sensing Image Segmentation},
-  author    = {Deng, Yuchen and Xu, Yang and Wei, Zhihui and Wu, Zebin},
-  booktitle = {European Conference on Computer Vision (ECCV)},
-  pages     = {611--628},
-  year      = {2026},
-  doi       = {10.1007/978-3-032-37242-0_34}
+@inproceedings{deng2026visual,
+  title={From Visual Primitives to Semantic Masks: Fine-Grained Visual-Linguistic Alignment for Open-Vocabulary Remote Sensing Image Segmentation},
+  author={Deng, Yuchen and Xu, Yang and Wei, Zhihui and Wu, Zebin},
+  booktitle={European Conference on Computer Vision},
+  pages={611--628},
+  year={2026},
+  organization={Springer}
 }
 ```
 
@@ -103,6 +103,3 @@ If you use SANO3 or FG-OVSSRS Bench in your research, please cite our paper.
 
 We thank the authors of [SAM 3](https://github.com/facebookresearch/sam3), [DINOv2](https://github.com/facebookresearch/dinov2), [SegEarth-OV](https://github.com/likyoo/SegEarth-OV) and [MMSegmentation](https://github.com/open-mmlab/mmsegmentation) for their open-source work.
 
-## License
-
-SANO3 code is released under [Apache-2.0](LICENSE). See [third-party licenses](third_party/README.md) for the included backbone code and tokenizer.
