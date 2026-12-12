@@ -3,7 +3,7 @@
 
 # From Visual Primitives to Semantic Masks: Fine-Grained Visual-Linguistic Alignment for Open-Vocabulary Remote Sensing Image Segmentation
 
-## **ECCV 2026**
+## ** 🎉 🎉 ECCV 2026**
 
 [Yuchen Deng](https://orcid.org/0009-0005-9710-6438) · [Yang Xu](https://orcid.org/0000-0003-3514-9705) · [Zhihui Wei](https://orcid.org/0000-0002-4841-6051) · [Zebin Wu](https://orcid.org/0000-0002-7162-0202)
 
